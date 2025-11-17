@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Saints: St. Dominic Savio & Don Bosco</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <style>
+    /* CLASSIC CATHOLIC BACKGROUND */
+    body {
+      margin: 0;
+      font-family: 'Georgia', serif;
+      color: #172235;
+      background: url('https://wallpapers.com/images/hd/classic-catholic-cross-5iy8nc3oiel1j99x.jpg') center top repeat-x,
+                  linear-gradient(145deg,#fdf6e3 75%, #e6dac4 100%);
+      min-height: 100vh;
+      background-size: 100vw 140px, cover;
+      background-blend-mode: luminosity;
+    }
+    header {
+      background: rgba(28,33,69,0.92);
+      color: #e9e5dc;
+      text-align: center;
+      padding: 48px 10vw 34px 10vw;
+      border-top: 9px double #c6b687;
+      border-bottom: 6px solid #ad9c6f;
+      font-family: 'Georgia', serif;
+      box-shadow: 0 4px 22px #2226430a;
+    }
+    header h1 {
+      margin: 0 0 16px 0;
+      font-size: 2.6em;
+      letter-spacing: 1.7px;
+      font-weight: 600;
+      text-shadow: 0 2px 32px #11233c23;
+    }
+    nav {
+      margin-top: -28px;
+      text-align: right;
+      font-size: 1.08em;
+      background: none;
+      padding: 0 10vw 10px 0;
+    }
+    nav a {
+      color: #eed887;
+      text-decoration: none;
+      margin-left: 21px;
+      font-weight: 500;
+      transition: color 0.27s;
+    }
+    nav a:hover { color: #fff9b5; }
+    .content {
+      max-width: 1050px;
+      margin: 28px auto;
+      background: rgba(255,255,255,0.94);
+      border: 2px solid #c7b080;
+      border-radius: 31px;
+      padding: 26px 3vw 38px 3vw;
+      box-shadow: 0 10px 44px #4c3c28c5;
+      display: flex;
+      flex-direction: row;
+      gap: 3vw;
+    }
+    @media (max-width: 900px) { .content { flex-direction: column; padding: 14px 0 28px 0; } }
+    .card {
+      background: #142947;
+      color: #faedcc;
+      border-radius: 18px;
+      box-shadow: 0 6px 24px #2e33426a;
+      padding: 34px 2vw 24px 2vw;
+      margin-bottom: 32px;
+      flex: 1;
+      text-align: center;
+      transition: background .41s, box-shadow .41s;
+      position: relative;
+      overflow: hidden;
+    }
+    .card:hover {
+      background: #233867;
+      box-shadow: 0 12px 34px #18198a48;
+    }
+    .portrait-img {
+      width: 170px;
+      height: 206px;
+      object-fit: cover;
+      border-radius: 13px;
+      border: 3px solid #ecd6a7;
+      box-shadow: 0 8px 38px #6e602650;
+      background: #efe0d7;
+      margin-bottom: 9px;
+      margin-top: -18px;
+      transition: transform .35s, box-shadow .35s, border-color .35s;
+    }
+    .card:hover .portrait-img {
+      transform: scale(1.09) rotate(-2.4deg);
+      box-shadow: 0 16px 56px #b3a77460;
+      border-color: #baa065;
+    }
+    .caption {
+      font-size: 1em;
+      color: #cfc2a1;
+      margin-bottom: 0px;
+      letter-spacing: 0.06em;
+      font-style: italic;
+    }
+    .bio {
+      margin: 10px 0 0 0;
+      font-size: 1.10em;
+      line-height: 1.66;
+      text-align: left;
+      background: rgba(255,255,255,0.22);
+      padding: 10px 14px 10px 14px;
+      border-radius: 12px;
+    }
+    /* Timeline for facts/history */
+    .timeline {
+      margin: 24px 0 0 0;
+      padding: 0;
+      list-style: none;
+    }
+    .timeline li {
+      margin-bottom: 18px;
+      padding-left: 0;
+      border-left: 3px solid #c7b080;
+      background: #f6f6f6e8;
+      color: #243852;
+      font-size: 1.02em;
+      padding: 8px 0 8px 16px;
+      border-radius: 6px;
+    }
+    /* Contact section */
+    .contact {
+      text-align: center;
+      background: #ece0c3;
+      color: #585246;
+      border-radius: 23px;
+      margin: 30px 3vw 0 3vw;
+      padding: 14px 0;
+      font-size: 1em;
+      letter-spacing: 0.05em;
+      border-top: 2px solid #d4be92;
+      font-family: 'Georgia', serif;
+    }
+    footer {
+      text-align: center;
+      color: #846f4b;
+      background: #ece0c3;
+      padding: 6px 0 14px 0;
+      margin-top: 22px;
+      border-top: 2px solid #d4be92;
+      font-size: 0.99em;
+      letter-spacing: 0.04em;
+    }
+    /* Responsive tweaks */
+    @media (max-width: 700px) {
+      header h1 { font-size: 1.3em }
+      nav { font-size: 1em; }
+      .card { padding: 17px 1vw 13px 1vw;}
+      .portrait-img { width:100px;height:120px;}
+      .bio { padding: 0 7px;}
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>DON BOSCO SCHOOL PARK CIRCUS</h1>
+    <div>Tribute to St. Dominic Savio &amp; Don Bosco</div>
+  </header>
+  <nav>
+    <a href="#savio">St. Dominic Savio</a>
+    <a href="#bosco">St. John Bosco</a>
+    <a href="#timeline">Timeline</a>
+  </nav>
+  <div class="content">
+    <!-- Card 1: St. Dominic Savio -->
+    <div class="card" id="savio">
+      <img class="portrait-img" src="ST DOMINIC.png" alt="St Dominic Savio">
+      <div class="caption">St. Dominic Savio</div>
+      <div class="bio">
+        Dominic Savio (April 2, 1842 – March 9, 1857) was an Italian adolescent student of Don Bosco. Known for his deep faith and kindness even as a child, he became a shining example for Catholic youth. At only 14, he was hailed for his “heroic virtue” and later canonised as the youngest non-martyr saint in the Catholic Church. His story inspires devotion, purity and joy in service.
+      </div>
+      <ul class="timeline">
+        <li>Born April 2, 1842, in Piedmont, Italy</li>
+        <li>Became student of Don Bosco</li>
+        <li>Died at age 14, 1857</li>
+        <li>Canonised in 1954 by Pope Pius XII</li>
+      </ul>
+    </div>
+    <!-- Card 2: St. John Bosco -->
+    <div class="card" id="bosco">
+      <img class="portrait-img" src="JOHN BOSCO.jpg" alt="St John Bosco">
+      <div class="caption">St. John Bosco</div>
+      <div class="bio">
+        John Bosco (August 16, 1815 – January 31, 1888), called Don Bosco, was a priest, mentor, and founder of the Salesians. Raised in hardship, he dedicated his life to helping needy youth, opening schools and developing the “Preventive System,” using reason, religion, and kindness. Don Bosco created a legacy of hope and compassionate education .
+      </div>
+      <ul class="timeline">
+        <li>Born August 16, 1815, Becchi, Italy</li>
+        <li>Ordained priest June 5, 1841</li>
+        <li>Founded Salesian Society 1859</li>
+        <li>Died January 31, 1888</li>
+      </ul>
+    </div>
+  </div>
+  <!-- Timeline Full Section -->
+  <section id="timeline">
+    <header style="background:#ede7cd;margin:22px 0 0 0;padding:18px;border-radius:18px;color:#232040;font-size:1.1em;text-align:center;">
+      <b>Key Moments in the Lives of the Saints</b>
+    </header>
+    <ul class="timeline" style="margin:0 auto;max-width:820px;">
+      <li>Don Bosco loses father at age 2, helps his mother on the family farm</li>
+      <li>As seminarian, Don Bosco works as servant and teacher to pay expenses</li>
+      <li>Dominic Savio attends Don Bosco’s boarding school, displaying strong virtue</li>
+      <li>Don Bosco develops education method based on reason, religion, kindness</li>
+      <li>Dominic’s biography by Don Bosco inspires his sainthood cause</li>
+      <li>Dominic Savio canonised as saint for “heroic virtue” in daily life</li>
+    </ul>
+</body>
+</html>
